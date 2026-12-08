@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "seq": 66,
- "updated": "2026-12-08T23:02:07Z",
+ "seq": 67,
+ "updated": "2026-12-08T23:02:42Z",
  "apps": {
   "606-radio-scanner": {
    "version": "1.2.0",
@@ -21,19 +21,19 @@
    }
   },
   "956-newswire": {
-   "version": "2.6.4",
-   "released": "2026-10-25",
-   "notes": "NewsWire is now 956 News Wire: new name on the app, installer and shortcuts (the old shortcuts are replaced), a new install folder, and a sleeker setup window. Your settings, feeds and product key are kept.",
+   "version": "2.7.0",
+   "released": "2026-12-08",
+   "notes": "The app now remembers new and opened headlines between starts. Also new: a step-by-step Guide (F1), Buy a Key inside the app, a Gold theme when you activate a key, and a new globe logo.",
    "setup": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-news-wire-v2.6.4/956NewsWireSetup.exe",
-    "sha256": "602a4695699b112dad02ac99452e9efe5804d028cd5b3342b9487b572d8c8fa6",
-    "size": 26205696,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-news-wire-v2.7.0/956NewsWireSetup.exe",
+    "sha256": "c7e6c5424267ee8d0a6e69aec96da4be2ee4ad503cd4c4e41e46ca926ed1505e",
+    "size": 26344448,
     "name": "956NewsWireSetup.exe"
    },
    "portable": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-news-wire-v2.6.4/956NewsWirePortable.exe",
-    "sha256": "566f809f2b155e75324012b844a9179d639f26ec23a18983542d5258a5d80d8b",
-    "size": 14445353,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-news-wire-v2.7.0/956NewsWirePortable.exe",
+    "sha256": "ed2261555e9b85c607f5833015e0151b6aa009be072679af42b427c18116e725",
+    "size": 14566287,
     "name": "956NewsWirePortable.exe"
    }
   },
