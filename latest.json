@@ -1,22 +1,22 @@
 {
  "schema": 1,
- "seq": 65,
- "updated": "2026-12-08T23:01:18Z",
+ "seq": 66,
+ "updated": "2026-12-08T23:02:07Z",
  "apps": {
   "606-radio-scanner": {
-   "version": "1.1.8",
-   "released": "2026-10-17",
-   "notes": "Fixed the Get 956 Radio Scanner link. Possible fix for the cursor freezing after clicking maximize.",
+   "version": "1.2.0",
+   "released": "2026-12-08",
+   "notes": "Song titles under the station name, automatic reconnect when a station drops, a step-by-step Guide (F1), and a new purple tower logo. Fixes for the yes/no box and a pop-up that could appear under the footer.",
    "setup": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/606-radio-scanner-v1.1.8/606RadioScannerSetup.exe",
-    "sha256": "b6eb696625ba1afb14bc7d83c4e8dcf28a25f82e66aa56d452b709100a8c2168",
-    "size": 19878912,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/606-radio-scanner-v1.2.0/606RadioScannerSetup.exe",
+    "sha256": "27287e6c37f41248241259af586a21a1aeb9450783e364ef2cba5634c2ab46c3",
+    "size": 20002816,
     "name": "606RadioScannerSetup.exe"
    },
    "portable": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/606-radio-scanner-v1.1.8/606RadioScannerPortable.exe",
-    "sha256": "aaf1377eb099e1217f15bc2d767e8ef1a233736e4a8a4071507ff81ed11705c1",
-    "size": 14965760,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/606-radio-scanner-v1.2.0/606RadioScannerPortable.exe",
+    "sha256": "c6dd62f876784a550cf80ea411c0493fd96fd931f92e6caf7706c4346780b8b2",
+    "size": 15103488,
     "name": "606RadioScannerPortable.exe"
    }
   },
