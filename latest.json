@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "seq": 64,
- "updated": "2026-11-13T23:20:50Z",
+ "seq": 65,
+ "updated": "2026-12-08T23:01:18Z",
  "apps": {
   "606-radio-scanner": {
    "version": "1.1.8",
@@ -38,19 +38,19 @@
    }
   },
   "956-radio-scanner": {
-   "version": "1.4.5",
-   "released": "2026-10-17",
-   "notes": "Possible fix for the cursor freezing after clicking maximize (top-right).",
+   "version": "1.5.0",
+   "released": "2026-12-08",
+   "notes": "Song titles under the station name, automatic reconnect when a station drops, a step-by-step Guide (F1), Buy a Key inside the app, a gold theme when you activate a key, and a new tower logo. Fixes for the yes/no box and the product key pop-up.",
    "setup": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-radio-scanner-v1.4.5/956RadioScannerSetup.exe",
-    "sha256": "2f2aa4befec6cd2dd8784bff6786ea322d09ece722d39186644fa920904ebe21",
-    "size": 19863552,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-radio-scanner-v1.5.0/956RadioScannerSetup.exe",
+    "sha256": "8013c5f1b83c1b2281b3c664e7e66b7f16a144c3623c595794c62f2332503260",
+    "size": 19984896,
     "name": "956RadioScannerSetup.exe"
    },
    "portable": {
-    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-radio-scanner-v1.4.5/956RadioScannerPortable.exe",
-    "sha256": "203af5c6da93d1a61fd38f6eda443b72e795d6542a297efb3f4c1bd5f5125dcf",
-    "size": 14951936,
+    "url": "https://github.com/louiecartoon/app-releases/releases/download/956-radio-scanner-v1.5.0/956RadioScannerPortable.exe",
+    "sha256": "3b436dc6a4febdc7e0fa4ae58306a7f4b0de49624eeba0e3281ce643a8ee7595",
+    "size": 15089664,
     "name": "956RadioScannerPortable.exe"
    }
   },
